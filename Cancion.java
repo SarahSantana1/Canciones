@@ -16,6 +16,7 @@ public class Cancion {
         this.salida = salida;
     }
 
+    
     public void mostrar() {
         System.out.println("Nombre: " + nombre);
         System.out.println("Artista: " + artista);
